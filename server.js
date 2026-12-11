@@ -15,7 +15,7 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 app.use(express.json({ limit: "1mb" }));
-app.use(express.static(path.join(ROOT, "public")));
+app.use(express.static(ROOT));
 app.use("/uploads", express.static(UPLOAD_DIR));
 
 const upload = multer({
