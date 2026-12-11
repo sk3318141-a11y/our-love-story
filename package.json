@@ -1,0 +1,13 @@
+{
+  "name": "our-love-story",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personalised birthday surprise pages with Razorpay UPI checkout",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "razorpay": "^2.9.5"
+  }
+}
