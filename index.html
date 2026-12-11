@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff1f5"><title>Our Love Story — Make a birthday unforgettable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/">♡ Our Love Story</a><span class="top-note">A little page. A lifetime of memories.</span></header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">MADE WITH LOVE ✦ SHARED FOREVER</span>
+  <h1>Make their birthday<br><em>feel unforgettable.</em></h1>
+  <p>Create a personal surprise filled with photos, reasons you love them, a virtual cake and a heartfelt letter.</p>
+  <a class="primary" href="#create">Create a surprise <span>→</span></a>
+  <div class="trust">♡ Personalised page &nbsp; · &nbsp; 90-day link &nbsp; · &nbsp; ₹199 one-time</div></div>
+  <div class="hero-art"><div class="spark s1">✦</div><div class="spark s2">♡</div><div class="photo-card"><div class="cake">🎂</div><div class="photo-caption">a day made just for you</div><div class="heart-row">♡ ♡ ♡</div></div><div class="bubble b1">Happy birthday!</div><div class="bubble b2">made with love</div></div>
+</section>
+<section class="steps"><div><b>01</b><span>Choose their name</span></div><div><b>02</b><span>Add your memories</span></div><div><b>03</b><span>Send the magic link</span></div></section>
+<section id="create" class="builder">
+  <div class="section-head"><span class="eyebrow">YOUR SURPRISE STARTS HERE</span><h2>Create their birthday page</h2><p>Five little steps to make someone feel very loved.</p></div>
+  <form id="surpriseForm">
+    <div class="step-panel active" data-step="0"><div class="step-title"><span>01</span><div><h3>The star ✨</h3><p>Who is this special page for?</p></div></div>
+      <label>Birthday star's name<input id="starName" maxlength="60" required placeholder="e.g. My favourite person"></label>
+      <div class="two"><label>Age <small>(optional)</small><input id="age" type="number" min="1" max="120" placeholder="Their age"></label><label>Birthday <small>(optional)</small><input id="birthday" type="date"></label></div>
+    </div>
+    <div class="step-panel" data-step="1"><div class="step-title"><span>02</span><div><h3>The cake 🎂</h3><p>Pick a cake for their special moment.</p></div></div>
+      <div class="cake-options"><label class="cake-option selected"><input type="radio" name="cake" value="pink" checked><span>🎂</span><b>Pink dream</b></label><label class="cake-option"><input type="radio" name="cake" value="choco"><span>🍫</span><b>Chocolate</b></label><label class="cake-option"><input type="radio" name="cake" value="berry"><span>🍓</span><b>Berry love</b></label></div>
+    </div>
+    <div class="step-panel" data-step="2"><div class="step-title"><span>03</span><div><h3>Balloons 🎈</h3><p>Add up to 50 reasons why you love them. Add at least one.</p></div></div>
+      <div id="reasons"><input class="reason" maxlength="120" placeholder="Your smile makes every day better…"></div>
+      <button type="button" class="secondary" id="addReason">＋ Add another reason</button><p class="hint" id="reasonCount">1 / 50 reasons</p>
+    </div>
+    <div class="step-panel" data-step="3"><div class="step-title"><span>04</span><div><h3>Your memories 📸</h3><p>Choose up to 5 JPG or PNG photos (under 5 MB each).</p></div></div>
+      <label class="upload-box">＋ Choose photos<input id="photos" type="file" accept="image/jpeg,image/png" multiple hidden></label>
+      <div id="photoPreview" class="photo-preview"></div>
+      <p class="hint">Only upload photos you have permission to share.</p>
+    </div>
+    <div class="step-panel" data-step="4"><div class="step-title"><span>05</span><div><h3>The letter 💌</h3><p>Write something they can read again and again.</p></div></div>
+      <label>Your birthday letter<textarea id="letter" maxlength="500" rows="6" placeholder="Happy birthday to my favourite person…"></textarea></label><div class="hint right"><span id="letterCount">0</span> / 500</div>
+      <div class="checkout-summary"><div><b>Our Love Story surprise page</b><small>Personalised page · link valid for 3 months</small></div><strong>₹199</strong></div>
+      <p class="secure">🔒 Secure checkout powered by Razorpay. UPI and other available methods appear at checkout.</p>
+    </div>
+    <div class="form-nav"><button type="button" class="secondary" id="back" disabled>Back</button><span id="stepLabel">Step 1 of 5</span><button type="button" class="primary" id="next">Continue →</button></div>
+    <p id="status" class="status" role="status"></p>
+  </form>
+</section>
+<section class="footer-note"><div>♡</div><h2>Some feelings deserve their own little place.</h2><p>Our Love Story · Made for memories</p></section>
+</main>
+<footer>© Our Love Story · Please share links thoughtfully and only with the intended person.</footer>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script><script src="/app.js"></script>
+</body></html>
